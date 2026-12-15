@@ -392,3 +392,4 @@ a.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:va
   .nav.open .hdr-call{display:block;margin:18px 0 0;font-size:18px;padding:6px}
   .nav.open .btn.hdr-cta{display:flex;justify-content:center;margin:14px 0 0;min-height:52px;font-size:16px}
 }
+.ig-feed{max-width:1100px;margin:26px auto 26px;min-height:120px;text-align:left}
