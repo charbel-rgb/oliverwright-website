@@ -20,7 +20,7 @@ Source files to regenerate the site: `build.py` (pages + text) and `posts.py` (b
 
 ## Hosting (recommended: Netlify — free tier is enough)
 1. Create a Netlify account → "Add new site" → "Deploy manually" → drag this whole folder in.
-2. Forms: Netlify detects the forms automatically. Site settings → Forms → Form notifications → add email notification to enquiries@oliverwright.com.au (and SMS/Slack if you want).
+2. Forms: Netlify detects the forms automatically. Site settings → Forms → Form notifications → add email notification to admin@oliverwright.com.au (and SMS/Slack if you want).
 3. Domain: Domain settings → add `oliverwright.com.au` and `www.oliverwright.com.au` → follow the DNS instructions at your domain registrar. HTTPS is automatic.
 4. Turn on "Pretty URLs" (Site configuration → Build & deploy → Post processing) so `/duplex-builder.html` serves as `/duplex-builder`.
 5. Cancel Squarespace **only after** the new site is live and you've checked it. Keep your email (Google Workspace/Outlook) DNS records — don't delete MX records when changing DNS.

@@ -11,7 +11,7 @@ SITE = {
     "mobile": "0447 069 931", "mtel": "+61447069931",
     "whatsapp": "https://wa.me/61447069931?text=" + "Hi%20Oliver%20Wright%2C%20I%27d%20like%20to%20enquire%20about%20a%20project.",
     "notify": "accounts@oliverwright.com.au",   # set this as the Netlify form notification email
-    "email": "enquiries@oliverwright.com.au",
+    "email": "admin@oliverwright.com.au",
     "instagram": "https://www.instagram.com/oliver_wright_constructions/",
     "licence": "490634C",               # NSW contractor licence number — legally required on advertising
     "abn": "63&nbsp;609&nbsp;503&nbsp;120",

@@ -55,7 +55,7 @@
     { id: 'team', k: ['team', 'who', 'owner', 'director', 'charbel', 'dominique', 'antonio', 'john', 'adam', 'jolene', 'neil', 'jessica', 'staff'],
       a: 'Oliver Wright is led by Charbel Hawi (Managing Director), a licensed builder and registered Building Practitioner with over 15 years\' experience, together with Dominique Hawi, Antonio Elhawy, John Ricci, Adam Sandler, Jolene Bailey, Neil McDonald and Jessica Henderson. [Meet the team](executive-team.html)' },
     { id: 'contact', k: ['contact', 'phone', 'call', 'email', 'office', 'address', 'hours', 'open', 'whatsapp', 'number', 'talk to someone', 'speak to'],
-      a: 'Call us on ' + PHONE + ', mobile or WhatsApp ' + MOBILE + ', or email enquiries@oliverwright.com.au. We\'re available Mon–Fri 7am–5pm. Or leave your details here and we will contact you within 24 hours.', lead: true },
+      a: 'Call us on ' + PHONE + ', mobile or WhatsApp ' + MOBILE + ', or email admin@oliverwright.com.au. We\'re available Mon–Fri 7am–5pm. Or leave your details here and we will contact you within 24 hours.', lead: true },
     { id: 'projects', k: ['project', 'projects', 'portfolio', 'gallery', 'example', 'photos', 'previous work', 'gorokan', 'past work'],
       a: 'Have a look at our [gallery](gallery.html): kitchens, bathrooms, living spaces and façades from our homes, including custom duplexes in Gorokan and Summerland Point on the Central Coast.' },
     { id: 'history', k: ['history', 'name', 'oliver wright', 'ernest', 'legacy', 'story', 'founder', 'since'],
@@ -156,7 +156,7 @@
     if (!live) { ok(); return; }
     fetch('/', { method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: new URLSearchParams(data).toString() })
       .then(function (r) { if (!r.ok) throw 0; ok(); })
-      .catch(function () { say('bot', 'Sorry, that didn\'t send. Please call ' + PHONE + ', WhatsApp ' + MOBILE + ' or email enquiries@oliverwright.com.au.'); chips(QUICK); });
+      .catch(function () { say('bot', 'Sorry, that didn\'t send. Please call ' + PHONE + ', WhatsApp ' + MOBILE + ' or email admin@oliverwright.com.au.'); chips(QUICK); });
   }
 
   // ---------- conversation ----------

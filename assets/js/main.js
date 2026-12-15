@@ -68,7 +68,7 @@
         .then(function (r) { if (!r.ok) throw new Error(r.status); done(); })
         .catch(function () {
           if (btn) { btn.disabled = false; btn.textContent = 'Try again'; }
-          if (msg) { msg.textContent = 'Sorry, your enquiry did not send. Please call us on 02 9055 9563 or email enquiries@oliverwright.com.au.'; msg.classList.add('show'); }
+          if (msg) { msg.textContent = 'Sorry, your enquiry did not send. Please call us on 02 9055 9563 or email admin@oliverwright.com.au.'; msg.classList.add('show'); }
         });
     });
   });
