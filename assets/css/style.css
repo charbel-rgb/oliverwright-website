@@ -399,3 +399,5 @@ a.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:va
 .fab{bottom:100px}
 .chat{bottom:220px;height:min(520px,calc(100vh - 250px))}
 @media (max-width:960px){.fab{bottom:calc(140px + env(safe-area-inset-bottom))}.chat{bottom:calc(210px + env(safe-area-inset-bottom));height:min(480px,calc(100vh - 240px))}}
+/* phones: lift the Call/WhatsApp/Consultation bar above the Netlify badge */
+@media (max-width:960px){.mbar{bottom:calc(52px + env(safe-area-inset-bottom))}.fab{bottom:calc(196px + env(safe-area-inset-bottom))}.chat{bottom:calc(266px + env(safe-area-inset-bottom));height:min(440px,calc(100vh - 300px))}}
